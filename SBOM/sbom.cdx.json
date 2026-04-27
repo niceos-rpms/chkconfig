@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/fedora-sysv/chkconfig"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "chkconfig",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "chkconfig"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.32-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "12369d4f1e298560363bd2ee7e45eb1522357bf3c02b8b178a71a8512f461626"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bd927dfaa5fa3f28abf290ce151309e8c0c96ee619199d261ba56c43a7734028"
+        }
+      ],
+      "purl": "pkg:rpm/chkconfig@1.32-1",
+      "type": "library",
+      "version": "1.32-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "47350674fe203fcfb51e9819d2f4262ac2f8a062fd08de0f9023c606677b3874"
+        }
+      ],
+      "name": "1.32.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/fedora-sysv/chkconfig/archive/refs/tags/1.32.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "1.32.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/fedora-sysv/chkconfig"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "chkconfig",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "chkconfig"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.32-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "12369d4f1e298560363bd2ee7e45eb1522357bf3c02b8b178a71a8512f461626"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "bd927dfaa5fa3f28abf290ce151309e8c0c96ee619199d261ba56c43a7734028"
+        }
+      ],
+      "purl": "pkg:rpm/chkconfig@1.32-1",
+      "type": "library",
+      "version": "1.32-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

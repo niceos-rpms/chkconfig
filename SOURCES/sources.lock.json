@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "1.32.tar.gz",
+      "gost12": "0be73ce085858fc2797607b4ceccc2870c0d46d7a40bfab95fa44bade5e5be7e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "1.32.tar.gz",
+      "remote_url": "https://github.com/fedora-sysv/chkconfig/archive/refs/tags/1.32.tar.gz",
+      "sha256": "47350674fe203fcfb51e9819d2f4262ac2f8a062fd08de0f9023c606677b3874",
+      "size": 194536,
+      "token": "https://github.com/fedora-sysv/chkconfig/archive/refs/tags/1.32.tar.gz",
+      "wanted": "1.32.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "chkconfig",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.32-1",
+    "name": "chkconfig",
+    "release": "1",
+    "version": "1.32"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "chkconfig.spec",
+    "gost12": "8c688486a22c981d55b870a01db3a261dd579c56f7578f8954afd02bfd017644",
+    "preprocessed_sha256": "9b1d1ab748e708e4d34cd0a208d268eed4d93a26014e79d60b64bb64bff77cd9",
+    "sha256": "12369d4f1e298560363bd2ee7e45eb1522357bf3c02b8b178a71a8512f461626"
+  }
+}
